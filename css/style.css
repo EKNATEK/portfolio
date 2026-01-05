@@ -1,0 +1,480 @@
+/* ===================================
+   RESET & BASIS STYLING
+   =================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: /* INDSÆT DIN BRØDTEKST FONT HER */ ;
+  background-color: #fffcf8;
+  color: #5a3a47;
+  line-height: 1.6;
+}
+
+/* ===================================
+   HEADER & NAVIGATION - MOBILE
+   =================================== */
+
+header {
+  padding: 20px;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo - vises på mobile */
+nav > .logo {
+  order: 1;
+}
+
+nav > .logo a {
+  display: block;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+/* Hamburger menu knap */
+.hamburger {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #5a3a47;
+  cursor: pointer;
+  order: 2;
+  padding: 5px 10px;
+}
+
+/* Navigation menu - skjult på mobile */
+nav ul {
+  display: none;
+  list-style: none;
+  position: absolute;
+  top: 80px;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+/* Når menu er åben */
+nav ul.open {
+  display: flex;
+  flex-direction: column;
+}
+
+nav ul li {
+  margin: 10px 0;
+}
+
+/* Skjul logo i mobile menu */
+nav ul .logo {
+  display: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #5a3a47;
+  font-size: 16px;
+}
+
+/* ===================================
+   MAIN CONTENT
+   =================================== */
+
+main {
+  padding: 20px;
+}
+
+.about-content {
+  max-width: 100%;
+}
+
+/* ===================================
+   TEMA LABEL & OVERSKRIFT
+   =================================== */
+
+.tema-label {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 5px;
+}
+
+h1 {
+  font-family: /* INDSÆT DIN OVERSKRIFT FONT HER */ ;
+  font-size: 48px;
+  font-weight: bold;
+  color: #5a3a47;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+/* ===================================
+   ARTICLE - TEKST INDHOLD
+   =================================== */
+
+article {
+  margin-bottom: 30px;
+}
+
+article p {
+  display: grid;
+  grid-column: 1 /-1;
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* ===================================
+   NAVIGATION LINKS (FORRIGE/NÆSTE)
+   =================================== */
+
+.project-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.project-navigation a {
+  text-decoration: none;
+  color: #90324e;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.prev-link {
+  margin-right: auto;
+}
+
+.next-link {
+  margin-left: auto;
+}
+
+/* ===================================
+   ASIDE - PROJEKT VISNING (Tema sider)
+   =================================== */
+
+.project-display {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.project-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #5a3a47;
+  font-size: 16px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+/* Figure og billede */
+figure {
+  margin: 0;
+}
+
+figure img {
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #666;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* ===================================
+   OM MIG SIDE - SPECIFIKKE STYLES
+   =================================== */
+
+/* Aside - billede og CTA på Om Mig */
+.about-visual {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-visual figure {
+  margin: 0 auto 40px;
+  max-width: 400px;
+}
+
+.about-visual figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* Contact CTA */
+.contact-cta {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.contact-cta p {
+  font-size: 18px;
+  color: #5a3a47;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+/* Kontakt knap */
+.knap {
+  display: inline-block;
+  background-color: #90324e;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: opacity 0.3s, transform 0.2s;
+}
+
+.knap:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Om Mig tekst */
+.about-text {
+  margin-bottom: 40px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* ===================================
+   FOOTER
+   =================================== */
+
+footer {
+  background-color: #90324e;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 60px;
+}
+
+footer p {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #fffcf8;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-links a {
+  display: inline-block;
+}
+
+.social-links img {
+  width: 32px;
+  height: 32px;
+  transition: opacity 0.3s;
+}
+
+.social-links img:hover {
+  opacity: 0.7;
+}
+
+/* ===================================
+   MEDIA QUERIES - TABLET & DESKTOP
+   =================================== */
+
+@media (min-width: 768px) {
+  /* ===== HEADER & NAVIGATION ===== */
+
+  .hamburger {
+    display: none;
+  }
+
+  nav > .logo {
+    display: none;
+  }
+
+  nav {
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  nav ul {
+    display: flex !important;
+    flex-direction: row;
+    position: static;
+    box-shadow: none;
+    padding: 0;
+    gap: 120px;
+    align-items: center;
+    background-color: transparent;
+  }
+
+  nav ul .logo {
+    display: block;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+  nav ul li a {
+    color: black;
+    position: relative;
+  }
+
+  /* Hover effekt */
+  nav ul li:not(.logo) a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 1px;
+    background-color: #90324e;
+    transition: width 0.3s;
+  }
+
+  nav ul li:not(.logo) a:hover::after {
+    width: 100%;
+  }
+
+  /* ===== MAIN CONTENT ===== */
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 60px;
+  }
+
+  /* ===== TEMA SIDER - GRID LAYOUT ===== */
+
+  .about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .tema-label {
+    grid-column: 1 / -1;
+  }
+
+  h1 {
+    grid-column: 1 / -1;
+    font-size: 72px;
+  }
+
+  article {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .project-navigation {
+    grid-column: 1;
+    grid-row: 4;
+    justify-content: space-between;
+  }
+
+  .project-display {
+    grid-column: 2;
+    grid-row: 3 / 5;
+    align-self: start;
+  }
+
+  .project-display figure img {
+    max-width: 100%;
+  }
+
+  /* ===== OM MIG SIDE - GRID LAYOUT ===== */
+
+  /* Overskriver grid for Om Mig */
+  .about-visual {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .about-text {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .about-visual figure {
+    max-width: 100%;
+  }
+
+  .about-text p {
+    font-size: 18px;
+  }
+
+  .contact-cta {
+    margin-top: 50px;
+  }
+
+  .contact-cta p {
+    font-size: 20px;
+  }
+
+  .knap {
+    padding: 14px 40px;
+    font-size: 17px;
+  }
+
+  /* ===== FOOTER ===== */
+
+  footer {
+    padding: 40px 20px;
+  }
+
+  .social-links img {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+/* ===================================
+   DESKTOP - STØRRE SKÆRME
+   =================================== */
+
+@media (min-width: 1200px) {
+  main {
+    padding: 60px 80px;
+  }
+
+  h1 {
+    font-size: 96px;
+    margin-bottom: 40px;
+  }
+
+  article p {
+    font-size: 18px;
+  }
+
+  .about-content {
+    gap: 100px;
+  }
+}
